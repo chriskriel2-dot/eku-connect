@@ -10,6 +10,8 @@ export async function middleware(request: NextRequest) {
   if (
     pathname.startsWith('/login') ||
     pathname.startsWith('/register') ||
+    pathname.startsWith('/forgot-password') ||
+    pathname.startsWith('/auth/reset-password') ||
     pathname.startsWith('/canvass')
   ) {
     return supabaseResponse;
